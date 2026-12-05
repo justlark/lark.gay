@@ -9,9 +9,9 @@ _Midway Menagerie_ is a monthly furry blogging carnival.
 We have a [Telegram channel](https://t.me/+s3amTSjDLd5hNjMx) for receiving
 updates and reminders, but you do not need to join to participate.
 
-The theme for November 2026 is
-["Furry, Sexuality, and Kink"](https://atom.whimsy.gay/blog/mm26/), hosted by
-Atom.
+The theme for December 2026 is
+["Furry Signals"](https://yen07.neocities.org/blogs/furry-signals?v=20261201.1),
+hosted by Yen.
 
 ## What is a blogging carnival
 
@@ -91,16 +91,18 @@ Want an example? Feel free to take a look at the
 
 ## The Carnival
 
-- **Dec 2026** | ??? (Yen)
-- **Nov 2026** |
-  ["Furry, Sexuality, and Kink"](https://atom.whimsy.gay/blog/mm26/) (Atom)
+- **Dec 2026** |
+  ["Furry Signals"](https://yen07.neocities.org/blogs/furry-signals?v=20261201.1)
+  (Yen)
+- **Nov 2026** | ["Furry, Sexuality, and Kink"](https://atom.whimsy.gay/mm26/)
+  (Atom)
 - **Oct 2026** | ["Furry Dreams"](https://anchovie.fish/blog/2026-11-01)
   (Anchovie)
 - **Sep 2026** |
   ["Identity and the Self"](https://energyscarf.net/blog/midway-menagerie-september-2026-roundup/)
   (Enii)
 - **Aug 2026** |
-  ["Where is furry?"](https://foxriot.com/blog/midway-menagerie-aug-roundup.html)
+  ["Where is Furry?"](https://foxriot.com/blog/midway-menagerie-aug-roundup.html)
   (Ån)
 - **Jul 2026** | ["Fandom and Community"](@/log/furry-roundup-jul-2026.md)
   (Lark)
