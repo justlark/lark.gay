@@ -91,6 +91,7 @@ Want an example? Feel free to take a look at the
 
 ## The Carnival
 
+- **Jan 2027** | "Furry Technology" (Lima)
 - **Dec 2026** |
   ["Furry Signals"](https://yen07.neocities.org/blogs/furry-signals?v=20261201.1)
   (Yen)
