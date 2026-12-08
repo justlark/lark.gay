@@ -6,6 +6,9 @@ author: @lark@gemini.lark.gay
 avatar: 🛰️
 license: CC BY-NC 4.0
 
+## 2026-12-08 19:02
+I've decided I'm going through with my plan to write a Gemini tinylog to Atom feed bridge. The tinylog format is pretty loosely specified and quite forgiving, so writing a parser for it is going to be interesting. If you're reading this, that may mean I succeeded!
+
 ## 2026-12-08 12:49
 I discovered yesterday that the instability I've been experiencing in my desktop setup is due to my USB dock not having enough bandwidth for my monitors. I am absolutely pissed that a box which turns some cables into other cables costs $400.
 
