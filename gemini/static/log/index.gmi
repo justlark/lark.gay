@@ -6,6 +6,9 @@ author: @lark@gemini.lark.gay
 avatar: 🛰️
 license: CC BY-NC 4.0
 
+## 2026-12-08 12:49
+I discovered yesterday that the instability I've been experiencing in my desktop setup is due to my USB dock not having enough bandwidth for my monitors. I am absolutely pissed that a box which turns some cables into other cables costs $400.
+
 ## 2026-12-02 13:59
 I've gone absolutely feral working on performance tuning for FanJam. Originally the goal was 10k concurrent users, because that's the capacity I'll need for ANE in January. But I want to be able to support 100k concurrent users… per convention. The crazy thing is I actually think I'm pretty close; I don't have the infrastructure to run a load test of that scale, but the math checks out. I've been setting up better observability and performance monitoring for the backend so I can identify bottlenecks and make targeted, data-informed optimizations, and it's been going very well.
 
