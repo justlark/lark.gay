@@ -9,3 +9,7 @@ My website is my primary home on the internet. You'll find more information abou
 This capsule hosts my tinylog, where I post miscellaneous thoughts throughout the day.
 
 => gemini://gemini.lark.gay/log/ Lark's Mission Log
+
+My tinylog is also available as a web feed.
+
+=> https://tinylog.link/gemini://gemini.lark.gay/log/ Lark's Mission Log (Feed)
