@@ -6,6 +6,10 @@ author: @lark@gemini.lark.gay
 avatar: 🛰️
 license: CC BY-NC 4.0
 
+## 2026-12-09 19:08
+Done! Holy heck was that a fast turnaround haha. Now I can bully my friends into subscribing to my tinylog, which is an easier sell when they don't have to install a whole separate app for it. Eventually I may set up a landing page for the site and generate web pages for each feed, but for now I'm happy to have the basic functionality down.
+=> https://tinylog.link/ Tinyfeed
+
 ## 2026-12-08 19:02
 I've decided I'm going through with my plan to write a Gemini tinylog to Atom feed bridge. The tinylog format is pretty loosely specified and quite forgiving, so writing a parser for it is going to be interesting. If you're reading this, that may mean I succeeded!
 
