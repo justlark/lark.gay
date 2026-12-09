@@ -12,4 +12,4 @@ This capsule hosts my tinylog, where I post miscellaneous thoughts throughout th
 
 My tinylog is also available as a web feed.
 
-=> https://tinylog.link/gemini://gemini.lark.gay/log/ Lark's Mission Log (Feed)
+=> https://tinylog.link/gemini%3A%2F%2Fgemini.lark.gay%2Flog%2F Lark's Mission Log (Feed)
