@@ -67,7 +67,7 @@ always happy to have guests, so feel free to make yourself at home.
 
 🌐 [Tinyfeed](https://codeberg.org/justlark/tinyfeed)
 
-> Tinyfeed is a gemspace tinylog to Atom feed bridge.
+> Tinyfeed is a gemspace tinylog to web feed bridge.
 
 🛰️ [Lark's Mission Log](gemini://gemini.lark.gay/log/)
 
