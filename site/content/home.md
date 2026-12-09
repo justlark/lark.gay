@@ -51,7 +51,7 @@ always happy to have guests, so feel free to make yourself at home.
 
 > Midway Menagerie is a monthly furry blogging carnival.
 
-🏷️ [LiteboxFS](https://codeberg.org/justlark/liteboxfs)
+🏷️ [LiteboxFS](https://codeberg.org/justlark/liteboxfs/)
 
 > LiteboxFS is a modern POSIX filesystem in a SQLite database.
 
@@ -65,7 +65,7 @@ always happy to have guests, so feel free to make yourself at home.
 > _The Lark Files_ is a collaborative scavenger hunt for building lore, finding
 > community, and getting offline.
 
-🌐 [Tinyfeed](https://codeberg.org/justlark/tinyfeed)
+🌐 [Tinyfeed](https://tinylog.link/)
 
 > Tinyfeed is a gemspace tinylog to web feed bridge.
 
