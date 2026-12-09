@@ -65,6 +65,10 @@ always happy to have guests, so feel free to make yourself at home.
 > _The Lark Files_ is a collaborative scavenger hunt for building lore, finding
 > community, and getting offline.
 
+🌐 [Tinyfeed](https://codeberg.org/justlark/tinyfeed)
+
+> Tinyfeed is a gemspace tinylog to Atom feed bridge.
+
 🛰️ [Lark's Mission Log](gemini://gemini.lark.gay/log/)
 
 > My tinylog in gemspace!
