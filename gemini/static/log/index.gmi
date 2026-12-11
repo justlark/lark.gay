@@ -6,6 +6,9 @@ author: @lark@gemini.lark.gay
 avatar: 🛰️
 license: CC BY-NC 4.0
 
+## 2026-12-11 18:42
+A friend told me a few months ago that our local mesh radio community has largely switched from Meshtastic to MeshCore, and I've had reflashing my radio on my todo list ever since. Finally actually got around to it. Hopefully I have people to talk to
+
 ## 2026-12-11 14:37
 Had a bit of a stressy time last night when my new laptop started getting random kernel panics. Spent a few hours debugging, and thankfully reseating the memory seems to have fixed it. But oh boy would faulty memory just be my luck when it comes to computers
 
