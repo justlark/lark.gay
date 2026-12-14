@@ -12,9 +12,9 @@ Or, if you want to chat more securely, message me on Signal.
 
 🔒️ `lark.64`
 
-If you want to know what Lark is up to, you can follow my tinylog in gemspace.
-If you don't know how to access gemspace, you can also subscribe to my tinylog
-as a web feed.
+If you want to know what Lark is up to, I post periodic updates in
+[gemspace](https://geminiprotocol.net/). If you don't know how to access
+gemspace, you can also subscribe to the web feed (RSS feed).
 
 🛰️ [Lark's Mission Log (gemspace)](gemini://gemini.lark.gay/log/)
 
