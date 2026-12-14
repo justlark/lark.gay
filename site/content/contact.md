@@ -8,11 +8,24 @@ hearing from folks!
 
 ✉️ [lark@lark.gay](mailto:lark@lark.gay)
 
-Or, if you want to chat more securely, message me on Signal:
+Or, if you want to chat more securely, message me on Signal.
 
-💬 `lark.64`
+🔒️ `lark.64`
 
-Here's my button, if you want to link to Lark Space:
+If you want to know what Lark is up to, you can follow my tinylog in gemspace.
+If you don't know how to access gemspace, you can also subscribe to my tinylog
+as a web feed.
+
+🛰️ [Lark's Mission Log (gemspace)](gemini://gemini.lark.gay/log/)
+
+📡
+[Lark's Mission Log (web feed)](https://tinylog.link/gemini://gemini.lark.gay/log/)
+
+For bigger, more infrequent updates, see my Now Page.
+
+⚡ [Lark Now](/now/)
+
+Here's my button, if you want to link to Lark Space.
 
 [![Lark Space](/assets/button.png)](/)
 
