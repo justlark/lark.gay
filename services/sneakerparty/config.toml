@@ -16,6 +16,8 @@ creator_email_addresses = [
 ]
 allow_comments_after_event_default = false
 redirect_to_instance = "https://gath.io"
+hide_fediverse = true
+hide_openstreetmap = true
 
 [database]
 mongodb_url = "${GATHIO_MONGODB_URL}"
