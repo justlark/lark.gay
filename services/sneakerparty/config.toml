@@ -18,6 +18,7 @@ allow_comments_after_event_default = false
 redirect_to_instance = "https://gath.io"
 hide_fediverse = true
 hide_openstreetmap = true
+footer_html = '<strong>{{siteName}}</strong> is a custom version of <a href="https://gath.io/">Gathio</a> run by <a href="https://lark.gay/">Lark</a>.'
 
 [database]
 mongodb_url = "${GATHIO_MONGODB_URL}"
