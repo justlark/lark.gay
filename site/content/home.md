@@ -94,9 +94,10 @@ No fee if I can get to you via the T.
 > Ace Archive is a participatory queer history project to archive the history of
 > the asexual and aromantic communities. Learn what Lark's work as an amateur
 > archivist has taught it about community engagement, resistance, and the nature
-> of activism. Lark will talk about blogging carnivals, copyright law, asexual
-> manifestos, emailing strangers, 19th-century German sexology, The Chastity
-> Underground, and that zine they found in Providence that changed everything.
+> of activism. Lark will talk about squatters’ rights, blogging carnivals,
+> fanfiction, asexual manifestos, punk rock, emailing strangers, 19th-century
+> German sexology, The Chastity Underground, and that zine they found in
+> Providence that changed everything.
 
 💾 **After Big Tech: Building a Sustainable Digital Future**
 
