@@ -81,9 +81,8 @@ No fee if I can get to you via the T.
 
 🏛️ **Archivist Rebellion: Defending Queer History**
 
-> Join Lark Aster from the Ace Archive project to learn how and guerrilla
-> archiving and community support puts queer history back into the hands of
-> queer people.
+> Join Lark Aster from the Ace Archive project to learn how guerrilla archiving
+> and community support puts queer history back into the hands of queer people.
 
 > Who do we entrust to preserve the history of our communities when the people
 > in power are trying to erase us? In a landscape where schools, libraries, and
