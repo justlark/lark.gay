@@ -92,7 +92,9 @@ while also being realistic about what I can actually commit to.
 
 I fear that this year's theme is going to be my hardest yet. The past three
 years have been about doing more, but this year might have to be about doing
-_less_.
+_less_. Each year since 2024, friends have been joking that my next theme should
+be "Say no to things"--a lighthearted joke coming from a place of genuine
+concern for my health and wellbeing. Maybe it's time I listen.
 
 ## Conclusion
 
