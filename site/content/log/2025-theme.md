@@ -1,10 +1,10 @@
 +++
-title = "My theme for 2025: Get Involved"
+title = "My theme for 2025: Getting involved"
 description = "Every calendar year, rather than make resolutions, I choose a *theme*. Here's how my theme for 2024 turned out, and here's what I'm planning for 2025."
 date = 2024-12-20
 
 [taxonomies]
-tags = ["community"]
+tags = ["personal"]
 
 [extra]
 uuid = "ae8163f0-4cf3-47b8-86f5-657c2919e8a2"

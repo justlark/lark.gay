@@ -125,4 +125,4 @@ what we can do for our communities to fight for a better tomorrow.
 [QT Library](https://www.qtlibrary.org/donate) need donations, and you should
 support them if you have the means.
 
-[^1]: It is my [Year of Collaboration](@/log/2026-theme.md), after all.
+[^1]: It is my [year of collaboration](@/log/2026-theme.md), after all.
